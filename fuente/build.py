@@ -115,6 +115,7 @@ def page(file, title, desc, body, extra_head='', scripts=(), frame_src='', crumb
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="vt-cortina" aria-hidden="true"></div>
 
   <p class="demo-bar"><span><strong>Sitio demo:</strong> Refri House es un negocio ficticio creado para mostrar el servicio de diseño de páginas web.</span> <a class="demo-bar__cta" href="https://carlosromeroportafolio.vercel.app/es/contacto?desde=demo-sitio" target="_blank" rel="noopener">¿Quieres una página así? Hablemos</a></p>
 
