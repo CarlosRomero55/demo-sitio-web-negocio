@@ -139,6 +139,13 @@ p { margin: 0 0 1em; }
   font-size: .82rem; text-align: center; padding: .4rem 1rem;
 }
 .demo-bar strong { color: var(--c-accent); }
+.demo-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .9rem; }
+.demo-bar__cta {
+  display: inline-flex; align-items: center; min-height: 32px; padding: 0 .75rem;
+  border-radius: 6px; background: #F2C14E; color: #1B1505; font-weight: 700; text-decoration: none; white-space: nowrap;
+}
+.demo-bar__cta:hover { background: #F7D06E; }
+.demo-bar__cta:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
 
 /* ---------- Header ---------- */
 .site-header {
